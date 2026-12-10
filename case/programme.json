@@ -1,0 +1,16 @@
+{
+  "schema": "show-programme/1",
+  "show": "Roadshow",
+  "report": "b3f5250ef0805f6e14176a987cfdd3e7af03c0f23abffeaf5ee601e97ecebc19",
+  "edition": "Matinee",
+  "slots": [
+    { "id": "NorthSlot", "room": "North", "begin": 100, "end": 110, "capacity": 50 },
+    { "id": "SouthSlot", "room": "South", "begin": 100, "end": 110, "capacity": 40 }
+  ],
+  "requests": [
+    { "id": "SneakGammaLo", "session": "Gamma", "clip": "GammaLo", "audience": 5, "priority": 9, "submitted": 57, "preference": ["NorthSlot"] },
+    { "id": "PlayAlphaLo", "session": "Alpha", "clip": "AlphaLo", "audience": 30, "priority": 5, "submitted": 55, "preference": ["NorthSlot"] },
+    { "id": "PlayBetaHi", "session": "Beta", "clip": "BetaHi", "audience": 25, "priority": 4, "submitted": 56, "preference": ["SouthSlot"] },
+    { "id": "PlayBetaLo", "session": "Beta", "clip": "BetaLo", "audience": 10, "priority": 3, "submitted": 58, "preference": ["SouthSlot"] }
+  ]
+}

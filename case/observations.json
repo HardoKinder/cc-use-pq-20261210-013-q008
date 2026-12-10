@@ -1,0 +1,44 @@
+{
+  "checks": [
+    {
+      "id": "AlphaHiSeen",
+      "session": "Alpha",
+      "clip": "AlphaHi",
+      "seat": "NorthObs",
+      "seen": 25,
+      "start": 10,
+      "end": 20,
+      "verdict": "confirmed"
+    },
+    {
+      "id": "BetaHiSeen",
+      "session": "Beta",
+      "clip": "BetaHi",
+      "seat": "SouthObs",
+      "seen": 25,
+      "start": 10,
+      "end": 20,
+      "verdict": "confirmed"
+    },
+    {
+      "id": "AlphaLoPermit",
+      "session": "Alpha",
+      "clip": "AlphaLo",
+      "seat": "NorthObs",
+      "seen": 40,
+      "start": 10,
+      "end": 16,
+      "verdict": "confirmed"
+    },
+    {
+      "id": "GammaLoSeen",
+      "session": "Gamma",
+      "clip": "GammaLo",
+      "seat": "NorthObs",
+      "seen": 25,
+      "start": 10,
+      "end": 15,
+      "verdict": "confirmed"
+    }
+  ]
+}

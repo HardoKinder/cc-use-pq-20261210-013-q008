@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {
+      "id": "Back",
+      "path": "back.txt"
+    },
+    {
+      "id": "Front",
+      "path": "front.txt"
+    }
+  ]
+}

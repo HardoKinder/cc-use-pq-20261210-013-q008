@@ -1,0 +1,10 @@
+{
+  "link": "SharedTrunk",
+  "rooms": [
+    "North",
+    "South"
+  ],
+  "capacityPerSecond": 60,
+  "registeredBy": "VenueOps",
+  "note": "两房间共用下行链路的每秒占用上限"
+}

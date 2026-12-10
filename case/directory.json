@@ -1,0 +1,39 @@
+{
+  "show": "Roadshow",
+  "rooms": [
+    "North",
+    "South"
+  ],
+  "seats": [
+    {
+      "id": "NorthHost",
+      "room": "North",
+      "role": "moderator"
+    },
+    {
+      "id": "NorthOp",
+      "room": "North",
+      "role": "operator"
+    },
+    {
+      "id": "NorthObs",
+      "room": "North",
+      "role": "observer"
+    },
+    {
+      "id": "SouthHost",
+      "room": "South",
+      "role": "moderator"
+    },
+    {
+      "id": "SouthOp",
+      "room": "South",
+      "role": "operator"
+    },
+    {
+      "id": "SouthObs",
+      "room": "South",
+      "role": "observer"
+    }
+  ]
+}

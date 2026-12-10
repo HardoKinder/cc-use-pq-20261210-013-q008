@@ -1,0 +1,36 @@
+event: open
+id: Alpha
+data: {"sequence":1,"minute":10,"received":10,"seat":"NorthHost","team":"Physics","room":"North"}
+
+event: open
+id: Beta
+data: {"sequence":1,"minute":10,"received":10,"seat":"SouthHost","team":"Chem","room":"South"}
+
+event: open
+id: Gamma
+data: {"sequence":1,"minute":10,"received":10,"seat":"NorthHost","team":"Draft","room":"North"}
+
+event: step
+id: Alpha
+data: {"sequence":2,"minute":12,"received":12,"seat":"NorthOp","tool":"Graph","result":"done","note":"高负载演示完成"}
+
+event: step
+id: Beta
+data: {"sequence":2,"minute":12,"received":12,"seat":"SouthOp","tool":"Graph","result":"done","note":"演示完成"}
+
+event: step
+id: Gamma
+data: {"sequence":2,"minute":12,"received":12,"seat":"NorthOp","tool":"Graph","result":"done","note":"演示完成"}
+
+event: clip
+id: Alpha
+data: {"sequence":3,"minute":13,"received":13,"seat":"NorthOp","clip":"AlphaHi","start":11,"end":19,"access":"public"}
+
+event: clip
+id: Beta
+data: {"sequence":3,"minute":13,"received":13,"seat":"SouthOp","clip":"BetaHi","start":11,"end":19,"access":"public"}
+
+event: clip
+id: Gamma
+data: {"sequence":3,"minute":13,"received":13,"seat":"NorthOp","clip":"GammaLo","start":11,"end":14,"access":"public"}
+

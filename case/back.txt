@@ -1,0 +1,28 @@
+event: clip
+id: Alpha
+data: {"sequence":4,"minute":14,"received":14,"seat":"NorthOp","clip":"AlphaLo","start":11,"end":15,"access":"public"}
+
+event: clip
+id: Beta
+data: {"sequence":4,"minute":14,"received":14,"seat":"SouthOp","clip":"BetaLo","start":11,"end":14,"access":"public"}
+
+event: close
+id: Gamma
+data: {"sequence":4,"minute":15,"received":15,"seat":"NorthHost","outcome":"abandoned"}
+
+event: answer
+id: Alpha
+data: {"sequence":5,"minute":20,"received":20,"seat":"NorthHost","topic":"Limits","text":"答辩记录"}
+
+event: answer
+id: Beta
+data: {"sequence":5,"minute":20,"received":20,"seat":"SouthHost","topic":"Limits","text":"答辩记录"}
+
+event: close
+id: Alpha
+data: {"sequence":6,"minute":21,"received":21,"seat":"NorthHost","outcome":"complete"}
+
+event: close
+id: Beta
+data: {"sequence":6,"minute":21,"received":21,"seat":"SouthHost","outcome":"complete"}
+

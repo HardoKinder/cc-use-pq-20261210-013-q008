@@ -1,0 +1,13 @@
+{
+  "schema": "show-venue/1",
+  "programme": "f15b4e31684639a911a66118c1b594e1ace3c0cf5911f8fb966e9e9555cbfc96",
+  "show": "Roadshow",
+  "seats": [
+    { "id": "NorthUsher", "room": "North" },
+    { "id": "SouthUsher", "room": "South" }
+  ],
+  "observations": [
+    { "id": "NorthMeter", "seat": "NorthUsher", "request": "PlayAlphaLo", "room": "North", "from": 101, "to": 105, "recorded": 106, "audience": 30, "result": "played" },
+    { "id": "SouthMeter", "seat": "SouthUsher", "request": "PlayBetaHi", "room": "South", "from": 100, "to": 108, "recorded": 109, "audience": 25, "result": "played" }
+  ]
+}
