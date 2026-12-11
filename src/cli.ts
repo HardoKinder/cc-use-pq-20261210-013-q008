@@ -7,6 +7,7 @@ import { followup, triage } from "./triage.js";
 import { issueVenue, venueReview, verifyVenue } from "./screen-log.js";
 import { issueRecovery, recovery, verifyRecovery } from "./recovery-cases.js";
 import { auditIntake } from "./intake-audit.js";
+import { evaluateLink, issueLinkShow, verifyLinkShow } from "./link-show.js";
 import { changes } from "./reconciliation.js";
 import { key, time } from "./activity.js";
 
@@ -22,6 +23,9 @@ const commands: Record<string, string[]> = {
   "compare-schedules": ["before", "after"],
   reconcile: ["report", "receipts", "cutoff", "output"],
   "verify-reconciliation": ["report", "receipts", "audit"],
+  "link-schedule": ["report", "directory", "case", "encoding-manifest", "cutoff", "encoding-width"],
+  "link-issue": ["report", "directory", "case", "encoding-manifest", "cutoff", "encoding-width", "output"],
+  "link-verify": ["report", "directory", "case", "encoding-manifest", "audit", "encoding-width"],
   preview: [...core, "cutoff"], issue: [...core, "cutoff", "output"],
   verify: [...core, "report"], evidence: ["report", "manifest", "session"], public: ["report"],
 };
@@ -75,6 +79,20 @@ async function main([name, ...args]: string[]) {
     const plan = get("plan");
     if (parsed.values.output) return issueSchedule(report, plan, cutoff, parsed.values.output);
     return schedule(report, plan, cutoff);
+  }
+  if (name === "link-schedule" || name === "link-issue" || name === "link-verify") {
+    const width = number(parsed.values["encoding-width"] ?? "8192", "encoding width", 1);
+    const common = {
+      reportPath: get("report"), directoryPath: get("directory"), casePath: get("case"),
+      encodingManifestPath: get("encoding-manifest"), encodingWidth: width,
+    };
+    if (name === "link-schedule") {
+      return evaluateLink({ ...common, cutoff: number(get("cutoff"), "link cutoff") });
+    }
+    if (name === "link-issue") {
+      return issueLinkShow({ ...common, cutoff: number(get("cutoff"), "link cutoff") }, get("output"));
+    }
+    return verifyLinkShow(common, get("audit"));
   }
   if (name === "verify-schedule") return verifySchedule(get("report"), get("plan"), get("schedule"));
   if (name === "compare-schedules") return compareSchedules(get("before"), get("after"));

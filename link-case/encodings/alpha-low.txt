@@ -1,0 +1,3 @@
+event: encoding
+id: Alpha-Low
+data: {"id":"Alpha-Low","program":"PA","session":"Alpha","clip":"Main","tier":"low","received":80,"interval":{"begin":0,"end":100},"segments":[{"from":0,"to":100,"rate":180}

@@ -1,0 +1,12 @@
+event: clip
+id: Beta
+data: {"sequence":3,"seat":"OpW","clip":"Main","start":50,"end":150,"access":"public","minute":145,"received":145}
+
+event: answer
+id: Beta
+data: {"sequence":4,"seat":"HostW","topic":"Link","text":"另一场的完整许可只对应本场低档版本","minute":148,"received":148}
+
+event: close
+id: Beta
+data: {"sequence":5,"seat":"HostW","outcome":"complete","minute":150,"received":150}
+

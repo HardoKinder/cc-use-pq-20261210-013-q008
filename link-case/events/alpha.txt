@@ -1,0 +1,20 @@
+event: open
+id: Alpha
+data: {"sequence":1,"seat":"HostE","room":"East","team":"TeamAlpha","minute":0,"received":0}
+
+event: step
+id: Alpha
+data: {"sequence":2,"seat":"OpE","tool":"Encoder","result":"done","note":"高低两档编码与独立测量准备","minute":20,"received":20}
+
+event: clip
+id: Alpha
+data: {"sequence":3,"seat":"OpE","clip":"Main","start":0,"end":100,"access":"public","minute":90,"received":90}
+
+event: answer
+id: Alpha
+data: {"sequence":4,"seat":"HostE","topic":"Link","text":"东厅与西厅同时放映，共享链路逐秒核对","minute":95,"received":95}
+
+event: close
+id: Alpha
+data: {"sequence":5,"seat":"HostE","outcome":"complete","minute":100,"received":100}
+

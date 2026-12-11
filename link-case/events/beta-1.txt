@@ -1,0 +1,8 @@
+event: open
+id: Beta
+data: {"sequence":1,"seat":"HostW","room":"West","team":"TeamBeta","minute":50,"received":50}
+
+event: step
+id: Beta
+data: {"sequence":2,"seat":"OpW","tool":"Encoder","result":"done","note":"低带宽档参数先到，许可随后到达","minute":100,"received":100}
+

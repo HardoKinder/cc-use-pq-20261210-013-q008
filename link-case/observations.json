@@ -1,0 +1,8 @@
+{
+  "checks": [
+    { "id": "ChkAlpha", "session": "Alpha", "clip": "Main", "seat": "ObsE",
+      "seen": 100, "start": 0, "end": 100, "verdict": "confirmed" },
+    { "id": "ChkBeta", "session": "Beta", "clip": "Main", "seat": "ObsW",
+      "seen": 160, "start": 50, "end": 150, "verdict": "confirmed" }
+  ]
+}

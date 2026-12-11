@@ -1,0 +1,164 @@
+{
+  "schema": "show-link-case/1",
+  "show": "LinkShow",
+  "report": "05bd89d9951188384eef84ee4ab62def634632f3bff47f46257299b686fe1810",
+  "edition": "Evening-008",
+  "link": {
+    "id": "SharedLink-1",
+    "capacityPerSecond": 900,
+    "unit": "kbps"
+  },
+  "rooms": [
+    "East",
+    "West"
+  ],
+  "slots": [
+    {
+      "id": "EastSlot",
+      "room": "East",
+      "begin": 0,
+      "end": 100,
+      "capacity": 50
+    },
+    {
+      "id": "WestSlot",
+      "room": "West",
+      "begin": 50,
+      "end": 150,
+      "capacity": 40
+    }
+  ],
+  "programs": [
+    {
+      "id": "PA",
+      "session": "Alpha",
+      "clip": "Main",
+      "room": "East",
+      "audience": 40,
+      "priority": 5,
+      "submitted": 10,
+      "preference": [
+        "EastSlot"
+      ],
+      "versions": [
+        {
+          "id": "Alpha-High",
+          "tier": "high"
+        },
+        {
+          "id": "Alpha-Low",
+          "tier": "low"
+        }
+      ]
+    },
+    {
+      "id": "PB",
+      "session": "Beta",
+      "clip": "Main",
+      "room": "West",
+      "audience": 30,
+      "priority": 4,
+      "submitted": 12,
+      "preference": [
+        "WestSlot"
+      ],
+      "versions": [
+        {
+          "id": "Beta-High",
+          "tier": "high"
+        },
+        {
+          "id": "Beta-Low",
+          "tier": "low"
+        }
+      ]
+    }
+  ],
+  "clearances": [
+    {
+      "id": "CL-AlphaHigh",
+      "version": "Alpha-High",
+      "seat": "ObsE",
+      "seen": 40,
+      "verdict": "granted",
+      "complete": true
+    },
+    {
+      "id": "CL-BetaHigh",
+      "version": "Beta-High",
+      "seat": "ObsW",
+      "seen": 45,
+      "verdict": "granted",
+      "complete": true
+    },
+    {
+      "id": "CL-BetaLow",
+      "version": "Beta-Low",
+      "seat": "ObsW",
+      "seen": 95,
+      "verdict": "granted",
+      "complete": true
+    }
+  ],
+  "measurements": [
+    {
+      "id": "M-AlphaHigh",
+      "version": "Alpha-High",
+      "seat": "MeasE",
+      "recorded": 60,
+      "segments": [
+        {
+          "from": 0,
+          "to": 40,
+          "rate": 620
+        },
+        {
+          "from": 40,
+          "to": 70,
+          "rate": 700
+        },
+        {
+          "from": 70,
+          "to": 100,
+          "rate": 760
+        }
+      ]
+    },
+    {
+      "id": "M-BetaHigh",
+      "version": "Beta-High",
+      "seat": "MeasW",
+      "recorded": 70,
+      "segments": [
+        {
+          "from": 50,
+          "to": 80,
+          "rate": 520
+        },
+        {
+          "from": 80,
+          "to": 150,
+          "rate": 560
+        }
+      ]
+    },
+    {
+      "id": "M-BetaLow",
+      "version": "Beta-Low",
+      "seat": "MeasW",
+      "recorded": 88,
+      "segments": [
+        {
+          "from": 50,
+          "to": 90,
+          "rate": 110
+        },
+        {
+          "from": 90,
+          "to": 150,
+          "rate": 120
+        }
+      ]
+    }
+  ]
+}

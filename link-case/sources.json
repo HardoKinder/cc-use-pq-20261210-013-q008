@@ -1,0 +1,7 @@
+{
+  "sources": [
+    { "id": "Alpha", "path": "events/alpha.txt" },
+    { "id": "Beta1", "path": "events/beta-1.txt" },
+    { "id": "Beta2", "path": "events/beta-2.txt" }
+  ]
+}

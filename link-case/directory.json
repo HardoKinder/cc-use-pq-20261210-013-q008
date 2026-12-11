@@ -1,0 +1,12 @@
+{
+  "show": "LinkShow",
+  "rooms": ["East", "West"],
+  "seats": [
+    { "id": "HostE", "room": "East", "role": "moderator" },
+    { "id": "OpE", "room": "East", "role": "operator" },
+    { "id": "ObsE", "room": "East", "role": "observer" },
+    { "id": "HostW", "room": "West", "role": "moderator" },
+    { "id": "OpW", "room": "West", "role": "operator" },
+    { "id": "ObsW", "room": "West", "role": "observer" }
+  ]
+}

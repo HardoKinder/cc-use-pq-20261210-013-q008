@@ -1,0 +1,4 @@
+event: encoding
+id: Beta-Low
+data: {"id":"Beta-Low","program":"PB","session":"Beta","clip":"Main","tier":"low","received":80,"interval":{"begin":50,"end":150},"segments":[{"from":50,"to":150,"rate":130}]}
+

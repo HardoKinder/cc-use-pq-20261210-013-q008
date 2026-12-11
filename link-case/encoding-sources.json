@@ -1,0 +1,8 @@
+{
+  "sources": [
+    { "id": "EncAlphaHigh", "path": "encodings/alpha-high.txt" },
+    { "id": "EncAlphaLow", "path": "encodings/alpha-low.txt" },
+    { "id": "EncBetaHigh", "path": "encodings/beta-high.txt" },
+    { "id": "EncBetaLow", "path": "encodings/beta-low.txt" }
+  ]
+}

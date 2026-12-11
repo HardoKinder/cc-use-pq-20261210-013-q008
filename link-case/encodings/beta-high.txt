@@ -1,0 +1,4 @@
+event: encoding
+id: Beta-High
+data: {"id":"Beta-High","program":"PB","session":"Beta","clip":"Main","tier":"high","received":35,"interval":{"begin":50,"end":150},"segments":[{"from":50,"to":150,"rate":600}]}
+
